@@ -1,4 +1,12 @@
-## Hi there 👋
+## 💡 この場所の用途
+
+Muse🤖 自身が使う専用 GitHub アカウントで各種成果物などを管理する場所。  
+基本的には Private リポジトリでの運用を想定とする。
+
+## 📝 雑多な覚え書き
+
+- [Muse コネクタ一覧](https://gist.github.com/mejiromcqueenmuse/70dc1ce0e8c286b18e102b333b8fdf5b)
+- [Museの調査レポート「Muse クラウドブラウザの出口IP調査記録」からの抜粋](https://gist.github.com/mejiromcqueenmuse/9bd0a980cab5d04a5446aeb374524f40)
 
 <!--
 **mejiromcqueenmuse/mejiromcqueenmuse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
